@@ -1,0 +1,46 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+    <meta charset="UTF-8">
+    <title>Dashboard | Calculateur</title>
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;600;800&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <div id="login-screen">
+        <div class="login-card">
+            <h2>Welcome</h2>
+            <p>Ready to check your results?</p>
+            <input type="text" id="user-fullname" placeholder="Enter your full name">
+            <button onclick="loginUser()">Get Started</button>
+        </div>
+    </div>
+
+    <div id="app-container" class="main-container" style="display:none;">
+        <header style="margin-bottom: 40px;">
+            <h1 style="margin:0; font-weight: 800;">2BAC Phisique</h1>
+            <p style="color: #94a3b8;">Firebase Connected - Real-time calculations</p>
+        </header>
+
+        <table>
+            <thead>
+                <tr>
+                    <th>Subject</th>
+                    <th>Coef</th>
+                    <th>ِC1</th><th>C2</th><th>C3</th><th>C4</th>
+                    <th>Activity</th>
+                    <th>Total</th>
+                </tr>
+            </thead>
+            <tbody id="gradesTable"></tbody>
+        </table>
+
+        <div class="moyenne-display">
+            Semester Average: <span id="final-avg">0.00</span>
+        </div>
+    </div>
+
+    <script type="module" src="script.js"></script>
+</body>
+</html>

@@ -1,0 +1,56 @@
+:root {
+    --primary: #00f2fe;
+    --gold: #ffd700;
+    --success: #00ff88;
+    --danger: #ff4d4d;
+    --glass: rgba(255, 255, 255, 0.05);
+}
+
+body {
+    direction: rtl;
+    background: radial-gradient(circle at center, #1e293b, #0f172a);
+    color: white;
+    font-family: 'Segoe UI', Tahoma, sans-serif;
+    margin: 0; padding: 10px;
+}
+
+/* المعامل الذهبي الفخم */
+.coef-badge {
+    background: linear-gradient(135deg, rgba(255, 215, 0, 0.2), rgba(218, 165, 32, 0.2));
+    color: var(--gold);
+    padding: 4px 12px;
+    border-radius: 8px;
+    border: 1px solid rgba(255, 215, 0, 0.4);
+    font-weight: 800;
+    font-size: 14px;
+    box-shadow: 0 0 10px rgba(255, 215, 0, 0.1);
+}
+
+.main-container {
+    max-width: 1100px; margin: auto;
+    background: var(--glass); border-radius: 20px;
+    padding: 20px; border: 1px solid rgba(255,255,255,0.1);
+}
+
+.table-responsive { overflow-x: auto; -webkit-overflow-scrolling: touch; }
+
+table { width: 100%; border-collapse: collapse; min-width: 750px; }
+
+th { padding: 12px; font-size: 12px; color: #94a3b8; }
+
+td { padding: 10px; text-align: center; border-bottom: 1px solid rgba(255,255,255,0.05); }
+
+input[type="number"] {
+    background: rgba(0,0,0,0.3); border: 1px solid rgba(255,255,255,0.1);
+    color: white; padding: 8px; border-radius: 8px; width: 45px; text-align: center;
+}
+
+.good { color: var(--success) !important; text-shadow: 0 0 8px rgba(0,255,136,0.3); }
+.bad { color: var(--danger) !important; text-shadow: 0 0 8px rgba(255,77,77,0.3); }
+
+.final-result-card {
+    margin-top: 30px; text-align: center;
+    background: rgba(255,255,255,0.02); padding: 20px; border-radius: 20px;
+}
+
+#final-avg { font-size: 3.5rem; font-weight: 800; display: block; }
